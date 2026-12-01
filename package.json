@@ -1,0 +1,15 @@
+{
+  "name": "reservai-reservoir-intelligence",
+  "version": "1.0.0",
+  "description": "RESERVAI — AI Reservoir & H2S Risk Screening Dashboard",
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client"
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
